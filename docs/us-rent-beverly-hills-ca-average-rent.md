@@ -1,0 +1,16 @@
+# Average Rent in Beverly Hills, CA: $4,250/mo (Dec 2026)
+
+> The typical rent in Beverly Hills, CA is $4,250 per month: the median of 452 rentals listed in December 2026. 8 in 10 ask between $2,295 and $21,450.
+
+## What the data shows
+
+1. How much is a 1-bedroom in Beverly Hills, CA? $2,992 per month, the median of 121 one-bedroom rentals.
+2. How much is a 2-bedroom in Beverly Hills, CA? $3,942 per month, the median of 152 two-bedroom rentals.
+3. What income do I need to rent in Beverly Hills, CA? About $170,000 a year before taxes, so a $4,250 rent is 30% of your income.
+4. What is the cheapest ZIP in Beverly Hills, CA? 90211 ($3,665), 90212 ($3,818), 90210 ($12,993), among those with 20 or more rentals listed.
+5. The typical rent in Beverly Hills, CA is $4,250 per month: the median of 452 rentals listed in December 2026. 8 in 10 ask between $2,295 and $21,450.
+6. What is the average rent in Beverly Hills, CA? The typical rent in Beverly Hills, CA is $4,250 per month: the median of 452 rentals listed in December 2026. 8 in 10 ask between $2,295 and $21,450.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/beverly-hills-ca/average-rent](https://www.aptologia.com/us/rent/beverly-hills-ca/average-rent)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
